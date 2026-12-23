@@ -25,7 +25,7 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 [![All Releases](https://img.shields.io/github/downloads/EarnifyXTeam/MuseNex-Updates/total?style=flat-square&color=22d3ee&label=Downloads)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases)
 [![Stars](https://img.shields.io/github/stars/EarnifyXTeam/MuseNex-Updates?style=flat-square&color=f59e0b)](https://github.com/EarnifyXTeam/MuseNex-Updates/stargazers)
 
-**[⬇️ Direct Download](#-download)** · **[✨ Features](#-why-musenex)** · **[🎓 Community](#-join-earnifyx-skillverse-100-free)** · **[🔐 Verify SHA-256](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[📄 License](#-license)**
+**[⬇️ Direct Download](#-download)** · **[✨ Features](#-why-musenex)** · **[📸 Screenshots](#-screenshots)** · **[🎓 Community](#-join-earnifyx-skillverse-100-free)** · **[🔐 Verify SHA-256](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[📄 License](#-license)**
 
 </div>
 
@@ -85,6 +85,18 @@ Local-first SQLite storage, strict TLS checks, and mandatory SHA-256 update veri
 </td>
 </tr>
 </table>
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+<img src="assets/musenex-desktop.jpg" alt="MuseNex Desktop App Interface" width="880" />
+
+<sub><b>MuseNex Desktop (Windows)</b> — Clean multi-account workspace with isolated sessions, Contacts, Proxies, Notes, Command Palette (<code>Ctrl+K</code>), and Light/Dark themes.</sub>
+
+</div>
 
 ---
 

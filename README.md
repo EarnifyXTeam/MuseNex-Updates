@@ -26,7 +26,7 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 [![All Releases](https://img.shields.io/github/downloads/EarnifyXTeam/MuseNex-Updates/total?style=flat-square&color=22d3ee&label=Downloads)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases)
 [![Stars](https://img.shields.io/github/stars/EarnifyXTeam/MuseNex-Updates?style=flat-square&color=f59e0b)](https://github.com/EarnifyXTeam/MuseNex-Updates/stargazers)
 
-**[⬇️ Download](#-download)** · **[✨ Highlights](#-why-musenex)** · **[🔐 Verify Checksums](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[🙏 Credits](#-credits--license)**
+**[⬇️ Download](#-download)** · **[✨ Highlights](#-why-musenex)** · **[🔐 Verify Checksums](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[📄 License](#-license)**
 
 </div>
 
@@ -170,14 +170,9 @@ All source code, build workflows, and technical documentation live in **[Earnify
 
 ---
 
-## 🙏 Credits & License
+## 📄 License
 
-MuseNex is a rebranded and hardened derivative built by **EarnifyX Automation**:
-
-- **Based on:** [MusePrime](https://github.com/shihabx01/museprime) by **Shihab Mahmud** (`shihabx01`)
-- **Upstream project:** [Multi-Agent Account Manager (Diehao)](https://github.com/ldjx7/multi-agent-account-manager) by **ldjx7**
-
-Licensed under the **Apache License 2.0** — all original copyright, license, and attribution notices are retained in [LICENSE](LICENSE). All third-party product names and trademarks belong to their respective owners.
+Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for full details. All third-party product names and trademarks belong to their respective owners.
 
 ---
 

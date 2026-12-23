@@ -26,7 +26,7 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 [![All Releases](https://img.shields.io/github/downloads/EarnifyXTeam/MuseNex-Updates/total?style=flat-square&color=22d3ee&label=Downloads)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases)
 [![Stars](https://img.shields.io/github/stars/EarnifyXTeam/MuseNex-Updates?style=flat-square&color=f59e0b)](https://github.com/EarnifyXTeam/MuseNex-Updates/stargazers)
 
-**[⬇️ Direct Download](#-download)** · **[✨ Features](#-why-musenex)** · **[🔐 Verify SHA-256](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[📄 License](#-license)**
+**[⬇️ Direct Download](#-download)** · **[✨ Features](#-why-musenex)** · **[🎓 Community](#-join-earnifyx-skillverse-100-free)** · **[🔐 Verify SHA-256](#-verify-integrity-sha-256)** · **[❓ FAQ](#-faq--troubleshooting)** · **[📄 License](#-license)**
 
 </div>
 
@@ -87,6 +87,42 @@ Local-first SQLite storage, strict TLS checks, and mandatory SHA-256 update veri
 </td>
 </tr>
 </table>
+
+---
+
+## 🎓 Join EarnifyX SkillVerse (100% FREE)
+
+<div align="center">
+
+### 🚀 Want to Learn AI & Online Earning for FREE?
+
+**100% FREE Knowledge | Learn From Home!**  
+Join our growing learning community and level up your digital skills:
+
+</div>
+
+| What You'll Learn |
+| :--- |
+| 🤖 **Muse AI & Latest AI Tools** — practical workflows and automation tips |
+| 📘 **Facebook Monetization** — grow pages and unlock earnings |
+| ▶️ **YouTube Growth** — channel strategy, content & monetization |
+| 🎵 **TikTok Strategies** — viral reach and audience building |
+| 💻 **Online Earning & Digital Skills** — real-world skills you can start today |
+
+<div align="center">
+
+<br />
+
+[![Join WhatsApp Group](https://img.shields.io/badge/WhatsApp%20Group-Join%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/LtF4LfKgHmA3etEZy0yC88?s=cl&p=a&iam=2)
+[![Join Telegram Group](https://img.shields.io/badge/Telegram%20Group-Join%20Now-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+vvh-ksMCvtgyZGZl)
+[![Join Telegram Community](https://img.shields.io/badge/Telegram%20Community-Join%20Now-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/EarnifyXCommunity)
+
+<br />
+
+**❤️ Learn Free • Grow Together • Succeed Together!**  
+*⚡ Powered by **EarnifyX Automation***
+
+</div>
 
 ---
 
@@ -182,6 +218,6 @@ Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for full de
 
 **MuseNex** · Maintained by **[EarnifyX Automation](https://github.com/EarnifyXTeam)**
 
-[Direct Download (Windows)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [Source Code](https://github.com/EarnifyXTeam/MuseNex) · [License](LICENSE)
+[Direct Download (Windows)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Join Community](#-join-earnifyx-skillverse-100-free) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [Source Code](https://github.com/EarnifyXTeam/MuseNex) · [License](LICENSE)
 
 </div>

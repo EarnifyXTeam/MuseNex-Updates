@@ -17,7 +17,7 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 
 [![Latest Release](https://img.shields.io/github/v/release/EarnifyXTeam/MuseNex-Updates?style=for-the-badge&color=2563eb&label=Latest%20Release)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/tag/v0.9.5)
 [![Download Windows](https://img.shields.io/badge/Download%20Windows-v0.9.5%20(.exe)-0ea5e9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe)
-[![Android APK](https://img.shields.io/badge/Android%20APK-Coming%20Soon-64748b?style=for-the-badge&logo=android&logoColor=white)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases)
+[![Android APK](https://img.shields.io/badge/Download%20Android-v0.9.5%20(.apk)-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_android.apk)
 [![License](https://img.shields.io/badge/License-Apache_2.0-6366f1?style=for-the-badge)](LICENSE)
 
 <br />
@@ -34,14 +34,15 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 ## ⬇️ Download
 
 > [!IMPORTANT]
-> **Direct Download (Windows x64 — v0.9.5):**  
-> 👉 **[Download `MuseNex_0.9.5_x64-setup.exe` (22.6 MB)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe)**  
+> **Direct Downloads (v0.9.5):**  
+> - **Windows (x64):** 👉 **[Download `MuseNex_0.9.5_x64-setup.exe` (22.6 MB)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe)**  
+> - **Android (APK):** 👉 **[Download `MuseNex_0.9.5_android.apk` (70.8 MB)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_android.apk)**  
 > Release Notes: **[v0.9.5 Release Page](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/tag/v0.9.5)** · Updater Feed: **[`latest.json`](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/latest.json)**
 
 | Platform | File | Status | Requirements | Download |
 | :--- | :--- | :---: | :--- | :--- |
 | **🪟 Windows (x64)** | `MuseNex_0.9.5_x64-setup.exe` | ✅ Available | Windows 10 / 11 (64-bit), WebView2 | [**Direct Download**](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) |
-| **🤖 Android (APK)** | `MuseNex_0.9.5_android.apk` | ⏳ Coming Soon | Android 7.0+ (API 24+), `arm64-v8a` | [Check Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) |
+| **🤖 Android (APK)** | `MuseNex_0.9.5_android.apk` | ✅ Available | Android 7.0+ (API 24+), `arm64-v8a` | [**Direct Download**](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_android.apk) |
 
 > [!TIP]
 > **Automatic In-App Updates:** MuseNex checks [`latest.json`](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/latest.json) on this repository (with GitHub Releases API fallback) and verifies the **SHA-256** checksum before installing any update.
@@ -155,6 +156,7 @@ After downloading, compare your file's hash with the official checksum published
 | File | Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
 | `MuseNex_0.9.5_x64-setup.exe` | 22.6 MB | `d52ba41802567dabe97349cde17997dfa7919896e1d93be69741a947c3b1bd85` |
+| `MuseNex_0.9.5_android.apk` | 70.8 MB | `48fe88df321835926291c47bd2b9671096359dfc58688f2c289b9d6169eb9683` |
 
 <details>
 <summary><b>Windows (PowerShell)</b></summary>
@@ -213,7 +215,7 @@ Attach `latest.json` to each GitHub Release on this repository:
 ```json
 {
   "version": "0.9.5",
-  "notes": "Initial official release of MuseNex v0.9.5 for Windows (x64).",
+  "notes": "Official release of MuseNex v0.9.5 for Windows (x64) and Android (arm64-v8a).",
   "pub_date": "2026-12-23T00:00:00Z",
   "release_page_url": "https://github.com/EarnifyXTeam/MuseNex-Updates/releases/tag/v0.9.5",
   "platforms": {
@@ -221,6 +223,11 @@ Attach `latest.json` to each GitHub Release on this repository:
       "url": "https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe",
       "sha256": "d52ba41802567dabe97349cde17997dfa7919896e1d93be69741a947c3b1bd85",
       "filename": "MuseNex_0.9.5_x64-setup.exe"
+    },
+    "android": {
+      "url": "https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_android.apk",
+      "sha256": "48fe88df321835926291c47bd2b9671096359dfc58688f2c289b9d6169eb9683",
+      "filename": "MuseNex_0.9.5_android.apk"
     }
   }
 }
@@ -240,6 +247,6 @@ Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for full de
 
 **MuseNex** · Maintained by **[EarnifyX Automation](https://github.com/EarnifyXTeam)**
 
-[Direct Download (Windows)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Join Community](#-join-earnifyx-skillverse-100-free) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [License](LICENSE)
+[Windows Download](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Android APK](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_android.apk) · [Join Community](#-join-earnifyx-skillverse-100-free) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [License](LICENSE)
 
 </div>

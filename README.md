@@ -96,6 +96,12 @@ Local-first SQLite storage, strict TLS checks, and mandatory SHA-256 update veri
 
 <sub><b>MuseNex Desktop (Windows)</b> — Clean multi-account workspace with isolated sessions, Contacts, Proxies, Notes, Command Palette (<code>Ctrl+K</code>), and Light/Dark themes.</sub>
 
+<br /><br />
+
+<img src="assets/musenex-add-account.jpg" alt="Add Muse Account Dialog" width="880" />
+
+<sub><b>Add Muse Account</b> — Per-account dedicated proxy (HTTP/HTTPS/SOCKS5) with IP test, global relay routing, custom time zone, and optional cookie import.</sub>
+
 </div>
 
 ---

@@ -22,7 +22,6 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 
 <br />
 
-[![Source Code](https://img.shields.io/badge/Source%20Code-EarnifyXTeam%2FMuseNex-181717?style=flat-square&logo=github)](https://github.com/EarnifyXTeam/MuseNex)
 [![All Releases](https://img.shields.io/github/downloads/EarnifyXTeam/MuseNex-Updates/total?style=flat-square&color=22d3ee&label=Downloads)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases)
 [![Stars](https://img.shields.io/github/stars/EarnifyXTeam/MuseNex-Updates?style=flat-square&color=f59e0b)](https://github.com/EarnifyXTeam/MuseNex-Updates/stargazers)
 
@@ -43,7 +42,6 @@ Fast, isolated, local-first multi-account desktop & mobile client for Muse.
 | :--- | :--- | :---: | :--- | :--- |
 | **🪟 Windows (x64)** | `MuseNex_0.9.5_x64-setup.exe` | ✅ Available | Windows 10 / 11 (64-bit), WebView2 | [**Direct Download**](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) |
 | **🤖 Android (APK)** | `MuseNex_0.9.5_android.apk` | ⏳ Coming Soon | Android 7.0+ (API 24+), `arm64-v8a` | [Check Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) |
-| **💻 Source Code** | Repository & CI workflows | ✅ Available | Node.js 22+, Rust 1.85+ | [EarnifyXTeam/MuseNex](https://github.com/EarnifyXTeam/MuseNex) |
 
 > [!TIP]
 > **Automatic In-App Updates:** MuseNex checks [`latest.json`](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/latest.json) on this repository (with GitHub Releases API fallback) and verifies the **SHA-256** checksum before installing any update.
@@ -173,9 +171,9 @@ When the Android APK is available, enable **Install unknown apps** for your brow
 </details>
 
 <details>
-<summary><b>Where are bug reports and source code tracked?</b></summary>
+<summary><b>Where can I get help or report issues?</b></summary>
 
-All source code, build workflows, and technical documentation live in **[EarnifyXTeam/MuseNex](https://github.com/EarnifyXTeam/MuseNex)**. This repository (`MuseNex-Updates`) is dedicated strictly to official releases, binaries, and update metadata.
+Join the **[EarnifyX SkillVerse community](#-join-earnifyx-skillverse-100-free)** on WhatsApp or Telegram for support, updates, and discussions. This repository (`MuseNex-Updates`) is dedicated to official releases, binaries, and update metadata.
 
 </details>
 
@@ -218,6 +216,6 @@ Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for full de
 
 **MuseNex** · Maintained by **[EarnifyX Automation](https://github.com/EarnifyXTeam)**
 
-[Direct Download (Windows)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Join Community](#-join-earnifyx-skillverse-100-free) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [Source Code](https://github.com/EarnifyXTeam/MuseNex) · [License](LICENSE)
+[Direct Download (Windows)](https://github.com/EarnifyXTeam/MuseNex-Updates/releases/download/v0.9.5/MuseNex_0.9.5_x64-setup.exe) · [Join Community](#-join-earnifyx-skillverse-100-free) · [Releases](https://github.com/EarnifyXTeam/MuseNex-Updates/releases) · [License](LICENSE)
 
 </div>

@@ -102,6 +102,12 @@ Local-first SQLite storage, strict TLS checks, and mandatory SHA-256 update veri
 
 <sub><b>Add Muse Account</b> — Per-account dedicated proxy (HTTP/HTTPS/SOCKS5) with IP test, global relay routing, custom time zone, and optional cookie import.</sub>
 
+<br /><br />
+
+<img src="assets/musenex-chat.jpg" alt="MuseNex Multi-Account Chat Workspace" width="880" />
+
+<sub><b>Multi-Account Chat Workspace</b> — Switch effortlessly between multiple Muse accounts with pinned chats, usage status, side chats, and direct connection controls.</sub>
+
 </div>
 
 ---
